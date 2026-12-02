@@ -1,6 +1,6 @@
 # 跨期精华 · 全部 A 类
 
-共 19 篇，按板块、最新在前。由 `export_markdown.py` 每次运行重建。
+共 20 篇，按板块、最新在前。由 `export_markdown.py` 每次运行重建。
 
 ## 空间音视频（2）
 
@@ -11,8 +11,11 @@
   - Ambisonics掩码自编码学空间表征，并发布冻结SELD评测。
   - 代码已开源 · [卡片](issues/2026-11-11.md#a-2611.09275)
 
-## Omni 全模态模型与智能体（2）
+## Omni 全模态模型与智能体（3）
 
+- **2026-12-02** [LFM3 Technical Report](https://arxiv.org/abs/2612.00514) · 9/10（新意 2/3 · 影响力 3/3 · 实证 2/2 · 契合度 2/2）
+  - 硬件在环重做端侧骨干与视听编解码，六个2B模型同骨干开源。
+  - 仅主页 · [卡片](issues/2026-12-02.md#a-2612.00514)
 - **2026-11-21** [WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding](https://arxiv.org/abs/2611.26409) · 扎实·影响力大 / 可作 baseline
   - 腾讯开源双语全模态视频理解模型族，1.2T与120+基准称开源SOTA
   - 代码已开源 · [卡片](issues/2026-11-21.md#a-2611.26409)
