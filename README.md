@@ -21,7 +21,7 @@
 
 | 期次 | 日期 | 风格 | A | B | 阅读 |
 | --- | --- | --- | ---: | ---: | --- |
-| 第 10 期 | 2026-12-02 | 流光（Gemini 启发） | 0 | 10 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-02/) · [Markdown](issues/2026-12-02.md) |
+| 第 10 期 | 2026-12-02 | 流光（Gemini 启发） | 0 | 9 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-02/) · [Markdown](issues/2026-12-02.md) |
 | 第 9 期 | 2026-11-28 | 暖陶（Claude 启发） | 0 | 5 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-11-28/) · [Markdown](issues/2026-11-28.md) |
 | 第 8 期 | 2026-11-25 | Kimi 风格 | 0 | 15 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-11-25/) · [Markdown](issues/2026-11-25.md) |
 | 第 7 期 | 2026-11-23 | OpenAI 风格 | 1 | 16 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-11-23/) · [Markdown](issues/2026-11-23.md) |
