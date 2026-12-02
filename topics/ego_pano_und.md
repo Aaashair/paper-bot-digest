@@ -4,7 +4,7 @@
 
 > 严格只收理解：第一人称（可穿戴/AI 眼镜）与 360° 全景视频的时空理解、问答、流式记忆、场景与三维几何感知
 
-共 6 篇 A、60 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 6 篇 A、61 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（6）
 
@@ -33,10 +33,11 @@
   - Dataset · 仅主页
   - 技术关键词：motion capture · egocentric · loco-manipulation
 
-## B 类（60）
+## B 类（61）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-02](../issues/2026-12-02.md) | [Metric 4D Modeling for Embodied Perception](https://arxiv.org/abs/2611.35119)<br><sub>University of Virginia/Reality Labs Research, Meta</sub> | 用度量相机编码统一预测真实尺度四维轨迹 | Method / Model/Weights | 架构与流式 | — | [代码已开源](https://github.com/facebookresearch/rlr_scale4d) |
 | [2026-11-28](../issues/2026-11-28.md) | [Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans](https://arxiv.org/abs/2611.34489)<br><sub>Central South University / Fudan University / KAUST</sub> | 用极点几何把冻结三维重建转成佩戴者识别与分割。 | Dataset / Method | 数据与评测 | — | 暂无 |
 | [2026-11-28](../issues/2026-11-28.md) | [AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos](https://arxiv.org/abs/2611.34347)<br><sub>Tencent Robotics X Lab · ICLR 2027 Conference Withdrawn Submission</sub> | 用因果前缀评第一人称社交决策的A-I-R-I链。 | Benchmark | 数据与评测 | — | [代码已开源](https://github.com/AIRIS-bench/AIRIS) |
 | [2026-11-28](../issues/2026-11-28.md) | [EgoCARBS: Egocentric Video Meets Active Acoustics for Kitchen Action Understanding](https://arxiv.org/abs/2611.33565)<br><sub>Cornell University / Amazon</sub> | 用眼镜和手表的超声回波补第一人称出画手部 | Dataset / Benchmark | 数据与评测 | — | [仅主页](https://saif-mahmud.github.io/projects/ego-carbs/) |

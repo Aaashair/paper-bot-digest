@@ -4,7 +4,7 @@
 
 > 语音/音频大模型（含纯音频侧推理、工具调用与语音能动性）、TTS/音效/音乐生成、语音-文本对齐与 tokenizer、大规模高质量语音数据集与管线
 
-共 5 篇 A、61 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 5 篇 A、58 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（5）
 
@@ -29,18 +29,15 @@
   - Dataset · 暂无
   - 技术关键词：source separation · stem-conditioned synthesis · MIDI-to-audio
 
-## B 类（61）
+## B 类（58）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [2026-12-02](../issues/2026-12-02.md) | [CaDiS: Causal Diffusion Transformer for Streaming Speech Generation](https://arxiv.org/abs/2611.38447)<br><sub>Adobe Research / University of Rochester · ICLR 2027 Conference Submission</sub> | 三阶段把预训练双向语音DiT改成四步块因果流式模型 | Method | 架构与流式 | — | [仅主页](https://cadis.pages.dev) |
-| [2026-12-02](../issues/2026-12-02.md) | [Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](https://arxiv.org/abs/2611.37197)<br><sub>The University of Tokyo/Sakana AI</sub> | 用139k小时注音合成语音补齐日语书面难读词 | Dataset | 数据与评测 | — | 暂无 |
-| [2026-12-02](../issues/2026-12-02.md) | [TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models](https://arxiv.org/abs/2611.36091)<br><sub>Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences</sub> | 用冻结TTS对语音模型生成块做尾部NLL策略蒸馏 | Method | 在线蒸馏 | — | 暂无 |
-| [2026-12-02](../issues/2026-12-02.md) | [What Words Cannot Carry: Paralinguistic Listening Notes for On-Policy Speech Language Model Distillation](https://arxiv.org/abs/2612.01296)<br><sub>Imperial College London / Johns Hopkins University / Technical University of Munich</sub> | 学生自写副语言听记，并与文本教师共享后做在线蒸馏 | Method | 在线蒸馏 | — | 暂无 |
-| [2026-12-02](../issues/2026-12-02.md) | [Speaker Separation via Audio Language Modeling](https://arxiv.org/abs/2612.01470)<br><sub>Interspeech 2026</sub> | 用因果语言模型按说话人一次生成离散 codec 流做分离 | Method | — | — | 暂无 |
-| [2026-12-02](../issues/2026-12-02.md) | [Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data](https://arxiv.org/abs/2611.36734)<br><sub>National Taiwan University/NTU AI-CoRE</sub> | 自合成音频构造监督与偏好对，并以折半权重合并做零数据自改进。 | Method | 离线对齐 | — | [代码已开源](https://github.com/YuXiangLin1234/Crossfeed) |
-| [2026-12-02](../issues/2026-12-02.md) | [WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](https://arxiv.org/abs/2611.36921)<br><sub>LY Corporation/Carnegie Mellon University · IEEE SLT 2026</sub> | 在波形域多轮做残差量化，累加各轮重建以替代隐空间RVQ。 | Method | 架构与流式 | — | 暂无 |
-| [2026-12-02](../issues/2026-12-02.md) | [MusicSTAR: Structure-Aware Temporal Attention Routing for Song Generation from a Single Long Caption](https://arxiv.org/abs/2611.37719)<br><sub>Tsinghua University / WeChat AI, Tencent · ICLR 2027（投稿）</sub> | 单条长描述经段落注意力路由做可控歌曲生成 | Method | 离线对齐 / 架构与流式 | — | 暂无 |
+| [2026-12-02](../issues/2026-12-02.md) | [S3-S2ST: Semantically Supervised Streaming Speech-to-Speech Translation](https://arxiv.org/abs/2610.36777)<br><sub>Shanghai Jiao Tong University / Shanghai Innovation Institute / Alibaba Token Foundry</sub> | 把句级语音对做成语义轨迹，用可调阈值决定何时开口翻译。 | Model/Weights / Method | 架构与流式 | — | [代码已开源](https://github.com/zhaoyx239/S3-S2ST) |
+| [2026-12-02](../issues/2026-12-02.md) | [Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants](https://arxiv.org/abs/2612.01594)<br><sub>Independent Researcher/National University of Singapore</sub> | 用约千分之一参数的前馈桥，让冻结语音生成器驱动另一套冻结声码器。 | Method | — | — | [仅主页](https://www.modelscope.cn/models/OrientLuna/OrTTS-Qwen3-LFM-0.6B) |
+| [2026-12-02](../issues/2026-12-02.md) | [TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models](https://arxiv.org/abs/2611.36091)<br><sub>Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences</sub> | 冻结TTS以分块尾部NLL蒸馏语音LLM副语言生成 | Method | 在线蒸馏 | — | 暂无 |
+| [2026-12-02](../issues/2026-12-02.md) | [What Words Cannot Carry: Paralinguistic Listening Notes for On-Policy Speech Language Model Distillation](https://arxiv.org/abs/2612.01296)<br><sub>Imperial College London / Technical University of Munich / Johns Hopkins University</sub> | 学生自写副语言听记，再与文本教师共享做在线蒸馏。 | Method | 在线蒸馏 | — | 暂无 |
+| [2026-12-02](../issues/2026-12-02.md) | [SongSculpt: Plan-Conditioned Fine-Grained Song Generation via Structured Temporal Planning](https://arxiv.org/abs/2611.37668)<br><sub>Tencent; Tsinghua University</sub> | 把自由提示换成可编辑的分段结构计划，再分轨生成并对齐多粒度偏好。 | Method | 离线对齐 / 架构与流式 | — | 暂无 |
 | [2026-11-28](../issues/2026-11-28.md) | [TigerTTS: Draft-Guided Multi-Frame Parallel Speech-Token Language Model for Fast and Robust Text-to-Speech](https://arxiv.org/abs/2611.34241)<br><sub>Wiz Holdings Pte. Ltd.</sub> | 整句NAR草稿按帧注入，LLM每步并行预测12个token。 | Method / System/Code | 架构与流式 | — | 暂无 |
 | [2026-11-25](../issues/2026-11-25.md) | [LiveAudio: From Bidirectional to Autoregressive Diffusion for Real-Time Streaming Video-to-Audio Generation](https://arxiv.org/abs/2611.30714)<br><sub>Tsinghua University / Monash University / Renmin University of China</sub> | 把双向视频到音频模型转成四步实时分块生成器 | Method / System/Code | 架构与流式 | — | [仅主页](https://streamaudio.github.io/) |
 | [2026-11-25](../issues/2026-11-25.md) | [MusicListenBench: Can Audio LLMs Hear the Difference Yet?](https://arxiv.org/abs/2611.29375)<br><sub>Singapore University of Technology and Design/University of Venice · ICLR 2027 Conference Submission</sub> | 成对FLIP/STAY听辨，分开音乐变化与纯声响变化 | Benchmark | 数据与评测 / 在线强化学习 | — | [代码已开源](https://github.com/AMAAI-Lab/MusicListenBench) |
@@ -94,6 +91,12 @@
 | [2026-11-11](../issues/2026-11-11.md) | [AudioCodex: Streaming Autoencoders for Live Audio](https://arxiv.org/abs/2611.12375)<br><sub>ISMIR 2026</sub> | 面向直播的严格因果、约 10 Hz 连续音频编码。 | — | — | — | 暂无 |
 | [2026-11-11](../issues/2026-11-11.md) | [Music Inpainting With Similarity-Guided Latent Diffusion](https://arxiv.org/abs/2611.11522)<br><sub>ISMIR 2026</sub> | 相似度检索引导扩散，修补音乐大段缺失。 | — | — | — | 暂无 |
 | [2026-11-11](../issues/2026-11-11.md) | [REAL: Reward Modeling through Evidence-Linked Analysis of Lifelikeness in Generated Speech](https://arxiv.org/abs/2611.12406) | 用时间戳证据链监督训练语音拟真奖励模型。 | — | — | — | 暂无 |
+
+## 副板块收录（1）
+
+主板块在别处、兼属本板块的论文。
+
+- 2026-12-02 · B · [LFM3 Technical Report](https://arxiv.org/abs/2612.00514)（主板块：Omni 全模态模型与智能体）
 
 ---
 
