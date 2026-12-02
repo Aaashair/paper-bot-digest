@@ -4,7 +4,7 @@
 
 > 严格只收理解：第一人称（可穿戴/AI 眼镜）与 360° 全景视频的时空理解、问答、流式记忆、场景与三维几何感知
 
-共 6 篇 A、61 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 6 篇 A、66 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（6）
 
@@ -33,11 +33,16 @@
   - Dataset · 仅主页
   - 技术关键词：motion capture · egocentric · loco-manipulation
 
-## B 类（61）
+## B 类（66）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [2026-12-02](../issues/2026-12-02.md) | [Metric 4D Modeling for Embodied Perception](https://arxiv.org/abs/2611.35119)<br><sub>University of Virginia/Reality Labs Research, Meta</sub> | 用度量相机编码统一预测真实尺度四维轨迹 | Method / Model/Weights | 架构与流式 | — | [代码已开源](https://github.com/facebookresearch/rlr_scale4d) |
+| [2026-12-02](../issues/2026-12-02.md) | [Metric 4D Modeling for Embodied Perception](https://arxiv.org/abs/2611.35119)<br><sub>University of Virginia / Reality Labs Research, Meta</sub> | 度量相机编码加非对称自训练，统一预测真实尺度四维轨迹 | Method / Model/Weights | 架构与流式 | — | [代码已开源](https://github.com/facebookresearch/rlr_scale4d) |
+| [2026-12-02](../issues/2026-12-02.md) | [RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory](https://arxiv.org/abs/2612.00920)<br><sub>University of New South Wales/Thapar Institute of Engineering and Technology</sub> | 在线把自我视频写成固定物体槽，只保留最近一次出现。 | Method / System/Code | 架构与流式 | — | [代码已开源](https://github.com/SparshRastogi/RETAIN) |
+| [2026-12-02](../issues/2026-12-02.md) | [Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World](https://arxiv.org/abs/2611.41695)<br><sub>Xiamen University, University of Hong Kong, Tsinghua University, The Chinese University of Hong Kong</sub> | 用4D状态图让冻结VLM维护并查询流式自我视频中的物体状态。 | Method / 智能体/工具调用 | 架构与流式 | — | [仅主页](https://dynamics-claw.pages.dev/) |
+| [2026-12-02](../issues/2026-12-02.md) | [PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos](https://arxiv.org/abs/2611.37686)<br><sub>INSAIT/Google</sub> | 免训练双分支流式记忆：答错才写入，概念树逐层抽象。 | Method | 架构与流式 | — | [仅主页](https://prep.insait.ai) |
+| [2026-12-02](../issues/2026-12-02.md) | [RevolveVLN: Evolving Egocentric Memory towards Spatial Intelligence in Vision-Language Navigation](https://arxiv.org/abs/2611.35950)<br><sub>Institute of Automation, Chinese Academy of Sciences / The Hong Kong University of Science and Technology (Guangzhou) /</sub> | 每步用最新流式几何刷新历史帧并对齐当前位姿 | Method | 架构与流式 | — | [仅主页](https://yilinj10.github.io/RevolveVLN/) |
+| [2026-12-02](../issues/2026-12-02.md) | [Learning to Evolve Scenes: Reasoning about Human Activities with Scene Graphs](https://arxiv.org/abs/2607.02425)<br><sub>Politecnico di Torino · NeurIPS 2026</sub> | 用活动条件图编辑预测第一人称场景图如何演化 | Method / Dataset | 数据与评测 | — | [仅主页](https://francescapistilli.github.io/GLEN) |
 | [2026-11-28](../issues/2026-11-28.md) | [Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans](https://arxiv.org/abs/2611.34489)<br><sub>Central South University / Fudan University / KAUST</sub> | 用极点几何把冻结三维重建转成佩戴者识别与分割。 | Dataset / Method | 数据与评测 | — | 暂无 |
 | [2026-11-28](../issues/2026-11-28.md) | [AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos](https://arxiv.org/abs/2611.34347)<br><sub>Tencent Robotics X Lab · ICLR 2027 Conference Withdrawn Submission</sub> | 用因果前缀评第一人称社交决策的A-I-R-I链。 | Benchmark | 数据与评测 | — | [代码已开源](https://github.com/AIRIS-bench/AIRIS) |
 | [2026-11-28](../issues/2026-11-28.md) | [EgoCARBS: Egocentric Video Meets Active Acoustics for Kitchen Action Understanding](https://arxiv.org/abs/2611.33565)<br><sub>Cornell University / Amazon</sub> | 用眼镜和手表的超声回波补第一人称出画手部 | Dataset / Benchmark | 数据与评测 | — | [仅主页](https://saif-mahmud.github.io/projects/ego-carbs/) |
