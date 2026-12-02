@@ -4,10 +4,14 @@
 
 > 统一全模态基座架构、跨模态理解/生成能力及通用多模态 Agent/工具规划；以实时/全双工交互机制为首要卖点的工作不在本板块（主板块归第 3 板块，本板块可作副板块）；只收好与非常好
 
-共 2 篇 A、21 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 3 篇 A、21 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
-## A 类（2）
+## A 类（3）
 
+- **2026-12-02** · [LFM3 Technical Report](https://arxiv.org/abs/2612.00514) · [第 10 期卡片](../issues/2026-12-02.md#a-2612.00514)
+  - 硬件在环重做端侧骨干与视听编解码，六个2B模型同骨干开源。
+  - Model/Weights / Tech Report · 仅主页 · Liquid AI
+  - 技术关键词：LiquidCodec · causal audio encoder · gated short convolutions
 - **2026-11-21** · [WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding](https://arxiv.org/abs/2611.26409) · [第 6 期卡片](../issues/2026-11-21.md#a-2611.26409)
   - 腾讯开源双语全模态视频理解模型族，1.2T与120+基准称开源SOTA
   - Tech Report / Model/Weights · 代码已开源 · Tencent WeChat Vision / Tsinghua
@@ -21,8 +25,8 @@
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [2026-12-02](../issues/2026-12-02.md) | [LFM3 Technical Report](https://arxiv.org/abs/2612.00514)<br><sub>Liquid AI</sub> | 硬件在环设计端侧三混合骨干，并开放六个约2B全模态模型。 | Model/Weights / Tech Report | 架构与流式 | 音频理解与生成 | [仅主页](https://huggingface.co/collections/LiquidAI/lfm3) |
-| [2026-12-02](../issues/2026-12-02.md) | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](https://arxiv.org/abs/2610.24791)<br><sub>HKUST / Huawei Research · ICLR 2027 Conference Submission</sub> | 单模态预训练后只训跨模态桥，并用非对称噪声日程统一音视频生成与编辑 | Method / Model/Weights | 架构与流式 | — | [代码已开源](https://github.com/HKUST-LongGroup/uniavc-model) |
+| [2026-12-02](../issues/2026-12-02.md) | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](https://arxiv.org/abs/2610.24791)<br><sub>HKUST/Huawei Research · ICLR 2027 Conference Submission</sub> | 先单模态训满再冻支路，用非对称噪声日程学跨模态桥 | Method / Model/Weights | 架构与流式 | — | [代码已开源](https://github.com/HKUST-LongGroup/uniavc-model) |
+| [2026-12-02](../issues/2026-12-02.md) | [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](https://arxiv.org/abs/2611.41580)<br><sub>Tsinghua University / Tongyi Lab, Alibaba Group / Peng Cheng Laboratory · NeurIPS 2026 Evaluations and Datasets Track</sub> | 构建图音视频多会话长期记忆基准，并按内容诊断检索失败 | Benchmark / Dataset | 数据与评测 | — | [代码已开源](https://github.com/jshmshijh/OmniMemBench) |
 | [2026-11-25](../issues/2026-11-25.md) | [StudioBench: Benchmarking Agentic Multimodal Large Language Models for Productive Audiovisual Creation](https://arxiv.org/abs/2611.28902)<br><sub>Tencent / University of Chinese Academy of Sciences / Peking University</sub> | 提出160任务的无模板音视频成片智能体基准并诊断质量闭环 | Benchmark | 数据与评测 | — | [代码已开源](https://github.com/openraiser/StudioBench) |
 | [2026-11-25](../issues/2026-11-25.md) | [Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents](https://arxiv.org/abs/2611.31891)<br><sub>ICLR 2027 Conference Submission</sub> | 用24.8万证据轨迹和SEPO训练全模态视频智能体 | Method / Dataset | 在线强化学习 / 数据与评测 | — | [代码已开源](https://github.com/Open-OmniCoach/omnicoach) |
 | [2026-11-21](../issues/2026-11-21.md) | [HiUni: Harmonizing Understanding and Generation in Shared Visual Space](https://arxiv.org/abs/2611.26107)<br><sub>ERNIE Team, Baidu · ICLR 2027 Conference Submission</sub> | ERNIE用共享ViT与稠密骨干把VLM扩成理解+像素扩散生成 | — | — | — | 暂无 |

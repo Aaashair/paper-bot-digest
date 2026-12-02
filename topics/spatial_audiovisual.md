@@ -4,7 +4,7 @@
 
 > 重点聚焦空间理解，Audio-only 与 Audio-Visual 双线并重；与板块 2–5 同一标准（只收好与非常好），无保护名额
 
-共 2 篇 A、9 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 2 篇 A、10 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（2）
 
@@ -17,11 +17,12 @@
   - Method / Benchmark · 代码已开源 · Donders Institute, Radboud University
   - 技术关键词：masked autoencoder · SELD · Ambisonics
 
-## B 类（9）
+## B 类（10）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [2026-12-02](../issues/2026-12-02.md) | [Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics](https://arxiv.org/abs/2611.37579)<br><sub>Meta Superintelligence Labs/Hebrew University of Jerusalem/New York University</sub> | 单一编码器在共享时间轴上用ProtoLoss联合预测视听 | Method / Benchmark | 架构与流式 / 数据与评测 | — | [代码已开源](https://github.com/facebookresearch/jep-av) |
+| [2026-12-02](../issues/2026-12-02.md) | [Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics](https://arxiv.org/abs/2611.37579)<br><sub>Meta Superintelligence Labs / Hebrew University of Jerusalem / New York University</sub> | 单ViT用ProtoLoss在共享时间轴上预测视听原型，并据此做世界模型规划。 | Method / Benchmark | 架构与流式 / 数据与评测 | — | [代码已开源](https://github.com/facebookresearch/jep-av) |
+| [2026-12-02](../issues/2026-12-02.md) | [AcousticAgent: A Floorplan-Centric Simulation Platform for Distributed Multi-Room Speech Processing](https://arxiv.org/abs/2610.22936)<br><sub>Shanghai University; Xi'an Jiaotong-Liverpool University</sub> | 户型图驱动可编辑多房间场景并生成多通道RIR | Dataset / System/Code | 数据与评测 | — | 暂无 |
 | [2026-11-25](../issues/2026-11-25.md) | [BEARING: Who Is Talking to Whom? Grounding Acoustic Direction in Vision for Online Multi-Party Conversation](https://arxiv.org/abs/2611.31735)<br><sub>University of Denver</sub> | 免标注配准阵列方位到画面，在线判别谁对谁说。 | Method / System/Code | 在线强化学习 / 离线对齐 | 全双工与实时交互 | 暂无 |
 | [2026-11-25](../issues/2026-11-25.md) | [From Spatial Perception to Speech Recovery: Binaural Semantic Adaptation for Spatially Grounded Multi-Talker Transcription](https://arxiv.org/abs/2611.29012)<br><sub>Xi'an Jiaotong-Liverpool University; University of Liverpool</sub> | 冻结骨干，用双耳共享编码和耳间差分补齐空间转写 | Method / Benchmark | 数据与评测 | — | 暂无 |
 | [2026-11-19](../issues/2026-11-19.md) | [Insight into Parametric First-Order Ambisonics Upscaling in Time and Frequency Domains](https://arxiv.org/abs/2611.23089)<br><sub>Ben-Gurion University</sub> | 按能量选早反射做FOA升阶，时频域更优 | — | — | — | 暂无 |
