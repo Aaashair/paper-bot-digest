@@ -2,7 +2,7 @@
 
 个人用的论文筛选归档，宁缺毋滥。每周三、周六中午（新加坡时间）更新。
 
-最新：第 9 期 · 2026-11-28（2026-11-26 – 2026-11-28）· [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-11-28/) · [Markdown](issues/2026-11-28.md) · [Page](https://cursor.com/canvas/store-e1c619e9-9a18-45c2-be84-6a0452d9876f/64510c92-4dce-4196-b8b8-1f618dc85549)
+最新：第 10 期 · 2026-12-02（2026-11-29 – 2026-12-02）· [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-02/) · [Markdown](issues/2026-12-02.md) · [Page](https://cursor.com/canvas/store-e1c619e9-9a18-45c2-be84-6a0452d9876f/64510c92-4dce-4196-b8b8-1f618dc85549)
 
 ## 板块
 
@@ -21,6 +21,7 @@
 
 | 期次 | 日期 | 风格 | A | B | 阅读 |
 | --- | --- | --- | ---: | ---: | --- |
+| 第 10 期 | 2026-12-02 | 流光（Gemini 启发） | 0 | 10 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-02/) · [Markdown](issues/2026-12-02.md) |
 | 第 9 期 | 2026-11-28 | 暖陶（Claude 启发） | 0 | 5 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-11-28/) · [Markdown](issues/2026-11-28.md) |
 | 第 8 期 | 2026-11-25 | Kimi 风格 | 0 | 15 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-11-25/) · [Markdown](issues/2026-11-25.md) |
 | 第 7 期 | 2026-11-23 | OpenAI 风格 | 1 | 16 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-11-23/) · [Markdown](issues/2026-11-23.md) |
