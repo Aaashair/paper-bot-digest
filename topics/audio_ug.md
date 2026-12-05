@@ -4,7 +4,7 @@
 
 > 语音/音频大模型（含纯音频侧推理、工具调用与语音能动性）、TTS/音效/音乐生成、语音-文本对齐与 tokenizer、大规模高质量语音数据集与管线
 
-共 5 篇 A、66 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 5 篇 A、70 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（5）
 
@@ -29,10 +29,14 @@
   - Dataset · 暂无
   - 技术关键词：source separation · stem-conditioned synthesis · MIDI-to-audio
 
-## B 类（66）
+## B 类（70）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-05](../issues/2026-12-05.md) | [Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](https://arxiv.org/abs/2612.05410)<br><sub>Manifestro</sub> | 无文本对话预训练后，用零初始化前缀学会朗读 | Model/Weights / Method | 数据与评测 | — | [权重已开源](https://github.com/Manifestro/caesura) |
+| [2026-12-05](../issues/2026-12-05.md) | [Reveal Time Distribution Distillation: Accelerating Masked Diffusion Text to Speech](https://arxiv.org/abs/2612.05282)<br><sub>IIT Madras (SPRING Lab)</sub> | 把32-call教师在各单元揭示时刻的软后验蒸馏进少调用LoRA。 | Method | — | — | 暂无 |
+| [2026-12-05](../issues/2026-12-05.md) | [2D Learned Speech Compression with Content-Adaptive Time-Frequency Modeling](https://arxiv.org/abs/2612.04940)<br><sub>Shanghai Jiao Tong University · ICLR 2027 (submission)</sub> | 把复谱时频场做二维学习压缩，单模型覆盖三种采样率 | Method | 架构与流式 | — | 暂无 |
+| [2026-12-05](../issues/2026-12-05.md) | [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027)<br><sub>Idiap Research Institute / EPFL / Brno University of Technology</sub> | 用[OPT]隐状态点积替代固定槽位，统一任意选项音频决策 | Method / Model/Weights | 架构与流式 | — | 未检测 |
 | [2026-12-02](../issues/2026-12-02.md) | [SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation](https://arxiv.org/abs/2611.37711)<br><sub>NVIDIA</sub> | 混合线性注意力扩到16B，并加时间对齐音频流与跨潜空间蒸馏 | Model/Weights / Method | 架构与流式 | — | [代码已开源](https://github.com/NVlabs/Sana) |
 | [2026-12-02](../issues/2026-12-02.md) | [S3-S2ST: Semantically Supervised Streaming Speech-to-Speech Translation](https://arxiv.org/abs/2610.36777)<br><sub>Shanghai Jiao Tong University / Shanghai Innovation Institute / Alibaba Token Foundry</sub> | 把句级语音对变成语义增量样本，用可调阈值决定何时提交译文。 | Model/Weights / Method | 架构与流式 | — | [代码已开源](https://github.com/zhaoyx239/S3-S2ST) |
 | [2026-12-02](../issues/2026-12-02.md) | [CaDiS: Causal Diffusion Transformer for Streaming Speech Generation](https://arxiv.org/abs/2611.38447)<br><sub>Adobe Research / University of Rochester · ICLR 2027 Conference Submission</sub> | 把双向语音扩散模型收成四步块因果流式TTS与VC | Method | 架构与流式 | — | [仅主页](https://cadis.pages.dev) |
