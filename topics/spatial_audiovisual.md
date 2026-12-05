@@ -4,7 +4,7 @@
 
 > 重点聚焦空间理解，Audio-only 与 Audio-Visual 双线并重；与板块 2–5 同一标准（只收好与非常好），无保护名额
 
-共 2 篇 A、10 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 2 篇 A、12 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（2）
 
@@ -17,10 +17,12 @@
   - Method / Benchmark · 代码已开源 · Donders Institute, Radboud University
   - 技术关键词：masked autoencoder · SELD · Ambisonics
 
-## B 类（10）
+## B 类（12）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-05](../issues/2026-12-05.md) | [BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation](https://arxiv.org/abs/2612.03887)<br><sub>Korea Advanced Institute of Science and Technology · AAAI 2027</sub> | 单耳谱编码配合耳间交叉注意力，并用物体槽同时定位多至三个声源。 | Method | — | — | 暂无 |
+| [2026-12-05](../issues/2026-12-05.md) | [NativeFOA: Representation, Editing, and Benchmarking for Spatial Audio](https://arxiv.org/abs/2612.03408)<br><sub>The Chinese University of Hong Kong/ByteDance/University of California San Diego</sub> | 用求和差分目标学习FOA表征，并以条件流匹配完成移动、删除与替换 | Method / Benchmark | 数据与评测 | — | [仅主页](https://nativefoa.github.io/) |
 | [2026-12-02](../issues/2026-12-02.md) | [Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics](https://arxiv.org/abs/2611.37579)<br><sub>Meta Superintelligence Labs / Hebrew University of Jerusalem / New York University</sub> | 单ViT用ProtoLoss在共享时间轴上预测视听原型，并据此做世界模型规划。 | Method / Benchmark | 架构与流式 / 数据与评测 | — | [代码已开源](https://github.com/facebookresearch/jep-av) |
 | [2026-12-02](../issues/2026-12-02.md) | [AcousticAgent: A Floorplan-Centric Simulation Platform for Distributed Multi-Room Speech Processing](https://arxiv.org/abs/2610.22936)<br><sub>Shanghai University; Xi'an Jiaotong-Liverpool University</sub> | 户型图驱动可编辑多房间场景并生成多通道RIR | Dataset / System/Code | 数据与评测 | — | 暂无 |
 | [2026-11-25](../issues/2026-11-25.md) | [BEARING: Who Is Talking to Whom? Grounding Acoustic Direction in Vision for Online Multi-Party Conversation](https://arxiv.org/abs/2611.31735)<br><sub>University of Denver</sub> | 免标注配准阵列方位到画面，在线判别谁对谁说。 | Method / System/Code | 在线强化学习 / 离线对齐 | 全双工与实时交互 | 暂无 |
