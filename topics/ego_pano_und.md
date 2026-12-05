@@ -4,7 +4,7 @@
 
 > 严格只收理解：第一人称（可穿戴/AI 眼镜）与 360° 全景视频的时空理解、问答、流式记忆、场景与三维几何感知
 
-共 6 篇 A、66 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 6 篇 A、68 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（6）
 
@@ -33,10 +33,12 @@
   - Dataset · 仅主页
   - 技术关键词：motion capture · egocentric · loco-manipulation
 
-## B 类（66）
+## B 类（68）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-05](../issues/2026-12-05.md) | [Learning Task Completion: Unified Training for VLA and Egocentric Video](https://arxiv.org/abs/2612.05789)<br><sub>Show Lab/National University of Singapore</sub> | 把完成边界改成停止目标，并用训练后丢弃的探针监督累计进度。 | Method | 架构与流式 | — | 未检测 |
+| [2026-12-05](../issues/2026-12-05.md) | [LoP3R: Long Sequence Panoramic 3D Reconstruction](https://arxiv.org/abs/2612.04356)<br><sub>KAIST AI / AIWORKX</sub> | 把全景共光心约束写入全局位姿图优化 | Method | — | — | [仅主页](https://cvlab-kaist.github.io/LoP3R/) |
 | [2026-12-02](../issues/2026-12-02.md) | [Metric 4D Modeling for Embodied Perception](https://arxiv.org/abs/2611.35119)<br><sub>University of Virginia / Reality Labs Research, Meta</sub> | 度量相机编码加非对称自训练，统一预测真实尺度四维轨迹 | Method / Model/Weights | 架构与流式 | — | [代码已开源](https://github.com/facebookresearch/rlr_scale4d) |
 | [2026-12-02](../issues/2026-12-02.md) | [RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory](https://arxiv.org/abs/2612.00920)<br><sub>University of New South Wales/Thapar Institute of Engineering and Technology</sub> | 在线把自我视频写成固定物体槽，只保留最近一次出现。 | Method / System/Code | 架构与流式 | — | [代码已开源](https://github.com/SparshRastogi/RETAIN) |
 | [2026-12-02](../issues/2026-12-02.md) | [Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World](https://arxiv.org/abs/2611.41695)<br><sub>Xiamen University, University of Hong Kong, Tsinghua University, The Chinese University of Hong Kong</sub> | 用4D状态图让冻结VLM维护并查询流式自我视频中的物体状态。 | Method / 智能体/工具调用 | 架构与流式 | — | [仅主页](https://dynamics-claw.pages.dev/) |

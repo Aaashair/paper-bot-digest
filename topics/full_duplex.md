@@ -4,7 +4,7 @@
 
 > 所有以「实时双向/全双工交互机制或流式主动交互体验」为核心卖点的工作：纯语音全双工、多/全模态全双工交互、主动式流式音视频助手、端到端实时音视频交互系统及其评测
 
-共 3 篇 A、18 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 3 篇 A、20 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（3）
 
@@ -21,10 +21,12 @@
   - Method / Model/Weights · 代码已开源 · NetEase Youdao
   - 技术关键词：Longest Stable Prefix · LSP · stable-prefix
 
-## B 类（18）
+## B 类（20）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-05](../issues/2026-12-05.md) | [TurnBench (v1) Can Be Solved Without Predicting Turn-Taking: Lessons for Turn-Taking Benchmarks](https://arxiv.org/abs/2612.05869)<br><sub>KTH Royal Institute of Technology</sub> | 证明v1话轮评分可被活动规则事后打满，并改为固定决策点协议。 | Benchmark / Method | 数据与评测 | — | [未检测](https://github.com/gabriel-skantze/turnbench-shortcuts) |
+| [2026-12-05](../issues/2026-12-05.md) | [Why Full-Duplex Speech Models Collapse in Long Conversations](https://arxiv.org/abs/2610.32349)<br><sub>Integrated Vision and Language Lab, KAIST / Kyung Hee University · ICLR 2027 Conference Submission</sub> | 钉住首个KV并惩罚复读，压低全双工长对话崩塌 | Benchmark / Method | 架构与流式 / 数据与评测 | — | 暂无 |
 | [2026-12-02](../issues/2026-12-02.md) | [Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction](https://arxiv.org/abs/2612.01017)<br><sub>University of Texas at Austin / Microsoft Research / Microsoft Gaming</sub> | 轨迹级语境奖励强化学习开放式主动流式交互 | Method | 在线强化学习 | — | 暂无 |
 | [2026-12-02](../issues/2026-12-02.md) | [StreamDLM: Streaming Video Understanding with Diffusion Large Language Model](https://arxiv.org/abs/2611.38688) | 首个块扩散流式视频模型，门控开口并冻结块内上下文。 | Method | 架构与流式 | — | 暂无 |
 | [2026-12-02](../issues/2026-12-02.md) | [InteractionBench: A Real-Time Interaction Benchmark for Streaming Video Systems](https://arxiv.org/abs/2610.05775)<br><sub>University of Pennsylvania / Stanford University / University of Illinois at Urbana-Champaign · ICLR 2027 Conference Submission</sub> | 新增负流与近失套件，按视频时钟同时评开口时机和沉默 | Benchmark / Dataset | 数据与评测 | — | [代码已开源](https://github.com/Espere-1119-Song/InteractionBench) |
