@@ -1,6 +1,6 @@
 # 跨期精华 · 全部 A 类
 
-共 20 篇，按板块、最新在前。由 `export_markdown.py` 每次运行重建。
+共 21 篇，按板块、最新在前。由 `export_markdown.py` 每次运行重建。
 
 ## 空间音视频（2）
 
@@ -23,8 +23,11 @@
   - 音视频全双工世界模型，边感知边生成可打断。
   - 代码已开源 · [卡片](issues/2026-11-13.md#a-2611.15131)
 
-## 全双工与实时交互（3）
+## 全双工与实时交互（4）
 
+- **2026-12-09** [MIRAGE: Unlocking Proactive Video Understanding from Image Streams](https://arxiv.org/abs/2612.11602) · 9/10（新意 2/3 · 影响力 3/3 · 实证 2/2 · 契合度 2/2）
+  - 用时刻精确的合成图流学习何时开口，并靠当前帧交叉注意力免去图像KV缓存。
+  - 仅主页 · [卡片](issues/2026-12-09.md#a-2612.11602)
 - **2026-11-13** [Decode Before You Hear: Speculative Listening for Chunk-Interleaved Full-Duplex Speech Language Models](https://arxiv.org/abs/2611.06982) · 开创性 / 可作 baseline
   - 听时用静音假设投机解码，无损加速全双工推理。
   - 暂无 · [卡片](issues/2026-11-13.md#a-2611.06982)

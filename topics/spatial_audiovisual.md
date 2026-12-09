@@ -4,7 +4,7 @@
 
 > 重点聚焦空间理解，Audio-only 与 Audio-Visual 双线并重；与板块 2–5 同一标准（只收好与非常好），无保护名额
 
-共 2 篇 A、12 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 2 篇 A、15 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（2）
 
@@ -17,10 +17,13 @@
   - Method / Benchmark · 代码已开源 · Donders Institute, Radboud University
   - 技术关键词：masked autoencoder · SELD · Ambisonics
 
-## B 类（12）
+## B 类（15）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-09](../issues/2026-12-09.md) | [Conversation FM: Tuning into Any Conversation in Acoustic Spaces](https://arxiv.org/abs/2612.12241)<br><sub>University of Washington/Zhejiang University/General Motors</sub> | 单阵列按座位分离，再用小模型收成对话频道。 | System/Code | — | — | 暂无 |
+| [2026-12-09](../issues/2026-12-09.md) | [SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs](https://arxiv.org/abs/2612.10637)<br><sub>Seoul National University/University of Seoul · ICLR 2027 Conference Submission</sub> | 把FOA空间测量外置为工具，由单声道模型自适应选时间窗 | Method / 智能体/工具调用 | 在线强化学习 / 推理范式 | 音频理解与生成 | 暂无 |
+| [2026-12-09](../issues/2026-12-09.md) | [SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance](https://arxiv.org/abs/2612.11378)<br><sub>Seoul National University/KAIST/NVIDIA · NeurIPS 2026</sub> | 用头躯指向性仿真扩到1.58万小时自我中心多方对话，并建即时问答基准 | Dataset / Benchmark | 数据与评测 | 音频理解与生成 | [仅主页](https://hs-yn.github.io/SitCom) |
 | [2026-12-05](../issues/2026-12-05.md) | [BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation](https://arxiv.org/abs/2612.03887)<br><sub>Korea Advanced Institute of Science and Technology · AAAI 2027</sub> | 单耳谱编码配合耳间交叉注意力，并用物体槽同时定位多至三个声源。 | Method | — | — | 暂无 |
 | [2026-12-05](../issues/2026-12-05.md) | [NativeFOA: Representation, Editing, and Benchmarking for Spatial Audio](https://arxiv.org/abs/2612.03408)<br><sub>The Chinese University of Hong Kong/ByteDance/University of California San Diego</sub> | 用求和差分目标学习FOA表征，并以条件流匹配完成移动、删除与替换 | Method / Benchmark | 数据与评测 | — | [仅主页](https://nativefoa.github.io/) |
 | [2026-12-02](../issues/2026-12-02.md) | [Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics](https://arxiv.org/abs/2611.37579)<br><sub>Meta Superintelligence Labs / Hebrew University of Jerusalem / New York University</sub> | 单ViT用ProtoLoss在共享时间轴上预测视听原型，并据此做世界模型规划。 | Method / Benchmark | 架构与流式 / 数据与评测 | — | [代码已开源](https://github.com/facebookresearch/jep-av) |
