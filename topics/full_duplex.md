@@ -4,10 +4,14 @@
 
 > 所有以「实时双向/全双工交互机制或流式主动交互体验」为核心卖点的工作：纯语音全双工、多/全模态全双工交互、主动式流式音视频助手、端到端实时音视频交互系统及其评测
 
-共 3 篇 A、20 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 4 篇 A、25 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
-## A 类（3）
+## A 类（4）
 
+- **2026-12-09** · [MIRAGE: Unlocking Proactive Video Understanding from Image Streams](https://arxiv.org/abs/2612.11602) · [第 12 期卡片](../issues/2026-12-09.md#a-2612.11602)
+  - 用时刻精确的合成图流学习何时开口，并靠当前帧交叉注意力免去图像KV缓存。
+  - Model/Weights / Method · 仅主页 · Kyutai Labs
+  - 技术关键词：MIRAPIX · MIRAVID · cross-attention
 - **2026-11-13** · [Decode Before You Hear: Speculative Listening for Chunk-Interleaved Full-Duplex Speech Language Models](https://arxiv.org/abs/2611.06982) · [第 2 期卡片](../issues/2026-11-13.md#a-2611.06982)
   - 听时用静音假设投机解码，无损加速全双工推理。
   - Method / Benchmark · 暂无 · CUHK-Shenzhen / Amphion
@@ -21,10 +25,15 @@
   - Method / Model/Weights · 代码已开源 · NetEase Youdao
   - 技术关键词：Longest Stable Prefix · LSP · stable-prefix
 
-## B 类（20）
+## B 类（25）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-09](../issues/2026-12-09.md) | [BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance](https://arxiv.org/abs/2612.07612)<br><sub>Salesforce AI Research</sub> | 把何时开口拆成 Jev 三动作控制器，整段 RL 只更新控制器。 | Method / Model/Weights | 在线强化学习 / 架构与流式 | — | [仅主页](https://github.com/SalesforceAIResearch/BLIPLiveJev) |
+| [2026-12-09](../issues/2026-12-09.md) | [Beyond Voice Activity: Robust Turn-Taking Prediction for Full-Duplex Speech Interaction with Real User Conversations](https://arxiv.org/abs/2612.10891)<br><sub>Shanghai Jiao Tong University / Ant Group</sub> | 三路错开ASR加续说头，按160ms预测话轮并自适应等待 | Method | 架构与流式 | — | 暂无 |
+| [2026-12-09](../issues/2026-12-09.md) | [Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech](https://arxiv.org/abs/2612.07578)<br><sub>Tencent / CityU / PKU</sub> | 用冻结隐状态双向门控修补全双工话轮执行 | Method | 架构与流式 | — | 暂无 |
+| [2026-12-09](../issues/2026-12-09.md) | [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](https://arxiv.org/abs/2612.11333)<br><sub>Tongji University / Tencent Youtu Lab</sub> | 用同一模型的多步代理做教师，把取证和开口决策蒸馏进端到端权重 | Method / Model/Weights | 在线蒸馏 | — | 暂无 |
+| [2026-12-09](../issues/2026-12-09.md) | [LiveCPR: A Benchmark and a Runtime Verifier for Time-Critical Proactive Mistake Correction](https://arxiv.org/abs/2612.10144)<br><sub>Karlsruhe Institute of Technology / KTH Royal Institute of Technology / Durham University</sub> | 评分表编译为时序逻辑，在线决定CPR纠错何时开口。 | Benchmark / System/Code | 数据与评测 | — | [未检测](https://github.com/Kratos-Wen/LiveCPR) |
 | [2026-12-05](../issues/2026-12-05.md) | [TurnBench (v1) Can Be Solved Without Predicting Turn-Taking: Lessons for Turn-Taking Benchmarks](https://arxiv.org/abs/2612.05869)<br><sub>KTH Royal Institute of Technology</sub> | 证明v1话轮评分可被活动规则事后打满，并改为固定决策点协议。 | Benchmark / Method | 数据与评测 | — | [未检测](https://github.com/gabriel-skantze/turnbench-shortcuts) |
 | [2026-12-05](../issues/2026-12-05.md) | [Why Full-Duplex Speech Models Collapse in Long Conversations](https://arxiv.org/abs/2610.32349)<br><sub>Integrated Vision and Language Lab, KAIST / Kyung Hee University · ICLR 2027 Conference Submission</sub> | 钉住首个KV并惩罚复读，压低全双工长对话崩塌 | Benchmark / Method | 架构与流式 / 数据与评测 | — | 暂无 |
 | [2026-12-02](../issues/2026-12-02.md) | [Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction](https://arxiv.org/abs/2612.01017)<br><sub>University of Texas at Austin / Microsoft Research / Microsoft Gaming</sub> | 轨迹级语境奖励强化学习开放式主动流式交互 | Method | 在线强化学习 | — | 暂无 |
