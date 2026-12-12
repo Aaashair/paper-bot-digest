@@ -21,7 +21,7 @@
 
 | 期次 | 日期 | 风格 | A | B | 阅读 |
 | --- | --- | --- | ---: | ---: | --- |
-| 第 13 期 | 2026-12-12 | OpenAI 风格 | 0 | 18 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-12/) · [Markdown](issues/2026-12-12.md) |
+| 第 13 期 | 2026-12-12 | OpenAI 风格 | 0 | 17 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-12/) · [Markdown](issues/2026-12-12.md) |
 | 第 12 期 | 2026-12-09 | 水墨风 | 1 | 16 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-09/) · [Markdown](issues/2026-12-09.md) |
 | 第 11 期 | 2026-12-05 | 杂志风 | 0 | 11 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-05/) · [Markdown](issues/2026-12-05.md) |
 | 第 10 期 | 2026-12-02 | 流光（Gemini 启发） | 1 | 26 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-02/) · [Markdown](issues/2026-12-02.md) |

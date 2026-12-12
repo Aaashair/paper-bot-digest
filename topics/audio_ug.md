@@ -4,7 +4,7 @@
 
 > 语音/音频大模型（含纯音频侧推理、工具调用与语音能动性）、TTS/音效/音乐生成、语音-文本对齐与 tokenizer、大规模高质量语音数据集与管线
 
-共 5 篇 A、81 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 5 篇 A、80 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（5）
 
@@ -29,7 +29,7 @@
   - Dataset · 暂无
   - 技术关键词：source separation · stem-conditioned synthesis · MIDI-to-audio
 
-## B 类（81）
+## B 类（80）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -38,7 +38,6 @@
 | [2026-12-12](../issues/2026-12-12.md) | [Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models](https://arxiv.org/abs/2612.13983)<br><sub>Jinan University</sub> | 用双头流形蒸馏截断冻结语音模型的串行RVQ | Method / System/Code | 架构与流式 | — | [代码已开源](https://github.com/tangdoou/DCMD-Bridge) |
 | [2026-12-12](../issues/2026-12-12.md) | [Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents](https://arxiv.org/abs/2612.14970) | 语音注入冻结LLM中间层，闭式岭回归再蒸馏46MB桥 | Method / Model/Weights | 架构与流式 | 全双工与实时交互 | [代码已开源](https://github.com/aswincsekar/l3-voice) |
 | [2026-12-12](../issues/2026-12-12.md) | [AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model](https://arxiv.org/abs/2612.16135)<br><sub>Georgia Institute of Technology/Dolby Laboratories</sub> | 分域多奖励RL训专家，再路由蒸馏成单一V2A模型 | Method / Model/Weights | 在线强化学习 / 在线蒸馏 | — | [仅主页](https://sichenzhu.github.io/audiomixdown) |
-| [2026-12-12](../issues/2026-12-12.md) | [LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS](https://arxiv.org/abs/2612.16022)<br><sub>Meituan LongCat Team</sub> | 块流匹配得到AR扩散TTS，再用RL与DMD做无监督少步后训练 | Method / Model/Weights | 在线强化学习 | — | [代码已开源](https://github.com/meituan-longcat/LongCat-AudioDiT2) |
 | [2026-12-09](../issues/2026-12-09.md) | [SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing](https://arxiv.org/abs/2612.11830)<br><sub>Skywork AI</sub> | 三目标连续分词器接Transfusion，统一全场景音频理解、生成与编辑。 | Model/Weights / Benchmark | 架构与流式 / 数据与评测 | — | [未检测](https://github.com/SkyworkAI/SkyAudio-V1) |
 | [2026-12-09](../issues/2026-12-09.md) | [Rethinking Text-First Pretraining for Audio Language Models](https://arxiv.org/abs/2612.06721)<br><sub>NAVER CLOUD / KAIST / University of Richmond · ICLR 2027 (submission)</sub> | 配平预算后，从零联合预训练比文本优先续训更均衡 | Method | — | — | 暂无 |
 | [2026-12-09](../issues/2026-12-09.md) | [Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving](https://arxiv.org/abs/2612.08475) | 用WiSE-FT锚点和零MOS物理奖励后训练两个英语音色 | Model/Weights / System/Code | 在线强化学习 / 离线对齐 | — | [未检测](https://github.com/0daycloud/spero-1) |
