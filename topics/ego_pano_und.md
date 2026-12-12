@@ -4,7 +4,7 @@
 
 > 严格只收理解：第一人称（可穿戴/AI 眼镜）与 360° 全景视频的时空理解、问答、流式记忆、场景与三维几何感知
 
-共 6 篇 A、69 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 6 篇 A、71 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（6）
 
@@ -33,10 +33,12 @@
   - Dataset · 仅主页
   - 技术关键词：motion capture · egocentric · loco-manipulation
 
-## B 类（69）
+## B 类（71）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-12](../issues/2026-12-12.md) | [Learning from Competing Memories for Egocentric 3D Object Tracking](https://arxiv.org/abs/2612.14935)<br><sub>University of Edinburgh / Max Planck Institute for Informatics / Saarland University</sub> | 在多条独立演化的竞争记忆上训练关联，并用历史证据排序假设 | Method | — | — | 暂无 |
+| [2026-12-12](../issues/2026-12-12.md) | [GazeMem: Gaze-Guided Object Memory for Long Egocentric Video Question Answering](https://arxiv.org/abs/2612.14510)<br><sub>Carnegie Mellon University/Cornell University</sub> | 用注视筛选物体并跟踪补视图，插件式增强长第一人称问答 | Method | — | — | 暂无 |
 | [2026-12-09](../issues/2026-12-09.md) | [EgoWAVE: Eye and Head Motion Decide When and Where to Encode for Efficient Egocentric Video Understanding on AR Glasses](https://arxiv.org/abs/2612.10018)<br><sub>New York University</sub> | 编码前用头眼运动决定何时取帧，再按注视做中央凹降采样。 | Method | 架构与流式 | — | 暂无 |
 | [2026-12-05](../issues/2026-12-05.md) | [Learning Task Completion: Unified Training for VLA and Egocentric Video](https://arxiv.org/abs/2612.05789)<br><sub>Show Lab/National University of Singapore</sub> | 把完成边界改成停止目标，并用训练后丢弃的探针监督累计进度。 | Method | 架构与流式 | — | 未检测 |
 | [2026-12-05](../issues/2026-12-05.md) | [LoP3R: Long Sequence Panoramic 3D Reconstruction](https://arxiv.org/abs/2612.04356)<br><sub>KAIST AI / AIWORKX</sub> | 把全景共光心约束写入全局位姿图优化 | Method | — | — | [仅主页](https://cvlab-kaist.github.io/LoP3R/) |

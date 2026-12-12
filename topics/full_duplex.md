@@ -4,7 +4,7 @@
 
 > 所有以「实时双向/全双工交互机制或流式主动交互体验」为核心卖点的工作：纯语音全双工、多/全模态全双工交互、主动式流式音视频助手、端到端实时音视频交互系统及其评测
 
-共 4 篇 A、25 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 4 篇 A、29 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（4）
 
@@ -25,10 +25,14 @@
   - Method / Model/Weights · 代码已开源 · NetEase Youdao
   - 技术关键词：Longest Stable Prefix · LSP · stable-prefix
 
-## B 类（25）
+## B 类（29）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-12](../issues/2026-12-12.md) | [EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices](https://arxiv.org/abs/2612.17232)<br><sub>Mohamed bin Zayed University of Artificial Intelligence</sub> | 每块只编码存储一次，旧KV按问回填，并学成每个事件只答一次。 | Method / System/Code | 架构与流式 | — | [代码已开源](https://github.com/ahmedheakl/EfficientStream) |
+| [2026-12-12](../issues/2026-12-12.md) | [DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks](https://arxiv.org/abs/2612.14354)<br><sub>University of Maryland, College Park</sub> | 五种仿真世界中直播评测全双工视听与三阶段工具使用 | Benchmark / Dataset | 数据与评测 | Omni 全模态模型与智能体 | [代码已开源](https://github.com/duplexworld/duplexworld-benchmark) |
+| [2026-12-12](../issues/2026-12-12.md) | [X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](https://arxiv.org/abs/2612.14829)<br><sub>X-LANCE Lab / Shanghai Jiao Tong University / Shanghai Innovation Institute</sub> | 动作门控双分支并行解码对话与工具调用 | System/Code / Benchmark | 架构与流式 | 音频理解与生成 | [仅主页](https://hengtaowu.github.io/xlive) |
+| [2026-12-12](../issues/2026-12-12.md) | [StreamJIT: Duplex inference for Timely Proactive Video Interaction](https://arxiv.org/abs/2612.15490)<br><sub>HKUST MMLab/Wuhan University/Peking University</sub> | 共享视觉特征上并行预生成答案，序列监督控制下发时机。 | Method / Benchmark | 架构与流式 | — | [仅主页](https://yxy0807.github.io/StreamJIT/) |
 | [2026-12-09](../issues/2026-12-09.md) | [BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance](https://arxiv.org/abs/2612.07612)<br><sub>Salesforce AI Research</sub> | 把何时开口拆成 Jev 三动作控制器，整段 RL 只更新控制器。 | Method / Model/Weights | 在线强化学习 / 架构与流式 | — | [仅主页](https://github.com/SalesforceAIResearch/BLIPLiveJev) |
 | [2026-12-09](../issues/2026-12-09.md) | [Beyond Voice Activity: Robust Turn-Taking Prediction for Full-Duplex Speech Interaction with Real User Conversations](https://arxiv.org/abs/2612.10891)<br><sub>Shanghai Jiao Tong University / Ant Group</sub> | 三路错开ASR加续说头，按160ms预测话轮并自适应等待 | Method | 架构与流式 | — | 暂无 |
 | [2026-12-09](../issues/2026-12-09.md) | [Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech](https://arxiv.org/abs/2612.07578)<br><sub>Tencent / CityU / PKU</sub> | 用冻结隐状态双向门控修补全双工话轮执行 | Method | 架构与流式 | — | 暂无 |
@@ -55,10 +59,12 @@
 | [2026-11-11](../issues/2026-11-11.md) | [Joi-Bench-Task: Benchmarking Task Coordination in Full-duplex Voice Agents through Interactive Simulation](https://arxiv.org/abs/2611.12118)<br><sub>Tencent</sub> | 用可干预模拟器评测语音智能体任务协调，商用系统仍失败。 | — | — | — | 暂无 |
 | [2026-11-11](../issues/2026-11-11.md) | [Benchmarking Speaker Embedders in the Sub-Second Regime for Real-Time Voice AI Agents](https://arxiv.org/abs/2611.09516)<br><sub>AIST 2026</sub> | 亚秒预算下对比开源说话人嵌入，给出实时语音助手部署建议。 | — | — | — | 暂无 |
 
-## 副板块收录（2）
+## 副板块收录（4）
 
 主板块在别处、兼属本板块的论文。
 
+- 2026-12-12 · B · [Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets](https://arxiv.org/abs/2612.14317)（主板块：音频理解与生成）
+- 2026-12-12 · B · [Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents](https://arxiv.org/abs/2612.14970)（主板块：音频理解与生成）
 - 2026-11-25 · B · [BEARING: Who Is Talking to Whom? Grounding Acoustic Direction in Vision for Online Multi-Party Conversation](https://arxiv.org/abs/2611.31735)（主板块：空间音视频）
 - 2026-11-25 · B · [Speak When You See It: Proactive Task Assistants Should Wait for Evidence, Not the Clock](https://arxiv.org/abs/2611.30895)（主板块：第一人称与全景理解）
 
