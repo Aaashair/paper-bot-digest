@@ -2,7 +2,7 @@
 
 个人用的论文筛选归档，宁缺毋滥。每周三、周六上午 10:00（新加坡时间）更新。
 
-最新：第 12 期 · 2026-12-09（2026-12-06 – 2026-12-09）· [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-09/) · [Markdown](issues/2026-12-09.md) · [Page](https://cursor.com/canvas/store-e1c619e9-9a18-45c2-be84-6a0452d9876f/64510c92-4dce-4196-b8b8-1f618dc85549)
+最新：第 13 期 · 2026-12-12（2026-12-10 – 2026-12-12）· [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-12/) · [Markdown](issues/2026-12-12.md) · [Page](https://cursor.com/canvas/store-e1c619e9-9a18-45c2-be84-6a0452d9876f/64510c92-4dce-4196-b8b8-1f618dc85549)
 
 ## 板块
 
@@ -21,6 +21,7 @@
 
 | 期次 | 日期 | 风格 | A | B | 阅读 |
 | --- | --- | --- | ---: | ---: | --- |
+| 第 13 期 | 2026-12-12 | OpenAI 风格 | 0 | 18 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-12/) · [Markdown](issues/2026-12-12.md) |
 | 第 12 期 | 2026-12-09 | 水墨风 | 1 | 16 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-09/) · [Markdown](issues/2026-12-09.md) |
 | 第 11 期 | 2026-12-05 | 杂志风 | 0 | 11 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-05/) · [Markdown](issues/2026-12-05.md) |
 | 第 10 期 | 2026-12-02 | 流光（Gemini 启发） | 1 | 26 | [网页](https://aaashair.github.io/paper-bot-digest/issues/2026-12-02/) · [Markdown](issues/2026-12-02.md) |

@@ -4,7 +4,7 @@
 
 > 重点聚焦空间理解，Audio-only 与 Audio-Visual 双线并重；与板块 2–5 同一标准（只收好与非常好），无保护名额
 
-共 2 篇 A、15 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 2 篇 A、19 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（2）
 
@@ -17,10 +17,14 @@
   - Method / Benchmark · 代码已开源 · Donders Institute, Radboud University
   - 技术关键词：masked autoencoder · SELD · Ambisonics
 
-## B 类（15）
+## B 类（19）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-12](../issues/2026-12-12.md) | [Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes](https://arxiv.org/abs/2612.14905)<br><sub>University of Surrey; Guangxi University</sub> | 为音频语言模型增加可按事件切换的双耳空间证据 | Benchmark / Method | 数据与评测 | — | 暂无 |
+| [2026-12-12](../issues/2026-12-12.md) | [SoundingBoxes: What, When, and Where Sounds Occur in Videos](https://arxiv.org/abs/2612.17343)<br><sub>Adobe Research/Georgia Institute of Technology</sub> | 用四级级联标注蒸馏出联合预测声事件内容、时间与画面位置的模型 | Method / Benchmark | 数据与评测 | — | [仅主页](https://soundingboxes.github.io/) |
+| [2026-12-12](../issues/2026-12-12.md) | [Learning Acoustic Scene Decomposition](https://arxiv.org/abs/2612.17263)<br><sub>University of Pennsylvania · ICLR 2027 (desk rejected)</sub> | 用重渲染误差梯度引导采样，联合恢复多源干声与RIR | Method | — | — | 暂无 |
+| [2026-12-12](../issues/2026-12-12.md) | [Loom: Leveraging In-situ Smart Speakers for Scalable Neural Floorplan Inference](https://arxiv.org/abs/2612.14390)<br><sub>The University of Hong Kong</sub> | 固定音箱加手机多视角声学，物理引导扩散反推平面图 | Method / System/Code | — | — | [代码已开源](https://github.com/aiot-lab/ArTrace) |
 | [2026-12-09](../issues/2026-12-09.md) | [Conversation FM: Tuning into Any Conversation in Acoustic Spaces](https://arxiv.org/abs/2612.12241)<br><sub>University of Washington/Zhejiang University/General Motors</sub> | 单阵列按座位分离，再用小模型收成对话频道。 | System/Code | — | — | 暂无 |
 | [2026-12-09](../issues/2026-12-09.md) | [SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs](https://arxiv.org/abs/2612.10637)<br><sub>Seoul National University/University of Seoul · ICLR 2027 Conference Submission</sub> | 把FOA空间测量外置为工具，由单声道模型自适应选时间窗 | Method / 智能体/工具调用 | 在线强化学习 / 推理范式 | 音频理解与生成 | 暂无 |
 | [2026-12-09](../issues/2026-12-09.md) | [SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance](https://arxiv.org/abs/2612.11378)<br><sub>Seoul National University/KAIST/NVIDIA · NeurIPS 2026</sub> | 用头躯指向性仿真扩到1.58万小时自我中心多方对话，并建即时问答基准 | Dataset / Benchmark | 数据与评测 | 音频理解与生成 | [仅主页](https://hs-yn.github.io/SitCom) |
