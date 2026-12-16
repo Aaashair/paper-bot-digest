@@ -1,9 +1,12 @@
 # 跨期精华 · 全部 A 类
 
-共 21 篇，按板块、最新在前。由 `export_markdown.py` 每次运行重建。
+共 23 篇，按板块、最新在前。由 `export_markdown.py` 每次运行重建。
 
-## 空间音视频（2）
+## 空间音视频（3）
 
+- **2026-12-16** [Distance-Selective Auditory Augmentation on Wireless Hearables](https://arxiv.org/abs/2612.22680) · 9/10（新意 3/3 · 影响力 2/3 · 实证 2/2 · 契合度 2/2）
+  - 用对侧陈旧音频在无线助听器上做实时距离选择性增强
+  - 暂无 · [卡片](issues/2026-12-16.md#a-2612.22680)
 - **2026-11-13** [MESH: Multi-receiver Evaluation of Spatial Hearing across Egocentric and Allocentric Views](https://arxiv.org/abs/2611.16787) · 可作 baseline
   - 开源近4万题MESH，评测多接收器自他心空间听觉，现有模型远未过关。
   - 代码已开源 · [卡片](issues/2026-11-13.md#a-2611.16787)
@@ -38,8 +41,11 @@
   - 用最长稳定前缀把全上下文 ASR 变成不可回改的流式识别。
   - 代码已开源 · [卡片](issues/2026-11-11.md#a-2611.06043)
 
-## 音频理解与生成（5）
+## 音频理解与生成（6）
 
+- **2026-12-16** [cohere-transcribe-2.0: Robust speech recognition with timestamps](https://arxiv.org/abs/2612.19230) · 9/10（新意 2/3 · 影响力 3/3 · 实证 2/2 · 契合度 2/2）
+  - 同一次前向用80ms CTC加10ms边界头出转写与词戳
+  - 权重已开源 · [卡片](issues/2026-12-16.md#a-2612.19230)
 - **2026-11-13** [ZONOS3-Mini Technical Report](https://arxiv.org/abs/2611.16525) · 可作 baseline
   - 开源端侧零样本克隆TTS，15Hz新编解码，55语WER 6.71%
   - 代码已开源 · [卡片](issues/2026-11-13.md#a-2611.16525)
