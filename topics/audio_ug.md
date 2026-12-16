@@ -4,10 +4,14 @@
 
 > 语音/音频大模型（含纯音频侧推理、工具调用与语音能动性）、TTS/音效/音乐生成、语音-文本对齐与 tokenizer、大规模高质量语音数据集与管线
 
-共 5 篇 A、80 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 6 篇 A、86 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
-## A 类（5）
+## A 类（6）
 
+- **2026-12-16** · [cohere-transcribe-2.0: Robust speech recognition with timestamps](https://arxiv.org/abs/2612.19230) · [第 14 期卡片](../issues/2026-12-16.md#a-2612.19230)
+  - 同一次前向用80ms CTC加10ms边界头出转写与词戳
+  - Model/Weights / Method · 权重已开源 · Cohere
+  - 技术关键词：word-level timestamps · forced aligner · automatic language identification
 - **2026-11-13** · [ZONOS3-Mini Technical Report](https://arxiv.org/abs/2611.16525) · [第 2 期卡片](../issues/2026-11-13.md#a-2611.16525)
   - 开源端侧零样本克隆TTS，15Hz新编解码，55语WER 6.71%
   - Tech Report / Model/Weights · 代码已开源
@@ -29,10 +33,16 @@
   - Dataset · 暂无
   - 技术关键词：source separation · stem-conditioned synthesis · MIDI-to-audio
 
-## B 类（80）
+## B 类（86）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-16](../issues/2026-12-16.md) | [WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models](https://arxiv.org/abs/2612.18324)<br><sub>Zhejiang University / Token Foundry, Alibaba Group</sub> | 用波形把冻结TTS似然变成奖励，再用GRPO蒸馏LALM表现力。 | Method | 在线强化学习 | — | [未检测](https://github.com/MM-Speech/WaveRL) |
+| [2026-12-16](../issues/2026-12-16.md) | [AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech](https://arxiv.org/abs/2612.21839)<br><sub>X-LANCE Lab, Shanghai Jiao Tong University / MoE Key Lab of Artificial Intelligence / Jiangsu Key Lab of Language Comput</sub> | 冻结TTS上用每头GMM-HMM软掩码解码并校准对齐 | Method | 架构与流式 | 全双工与实时交互 | [仅主页](https://x-lance.github.io/AFTER/) |
+| [2026-12-16](../issues/2026-12-16.md) | [Note to Self: Grounded Entity Memory for Conversational ASR](https://arxiv.org/abs/2612.23471)<br><sub>AAAI 2027</sub> | 用通话假设自写实体，靠声学检索软注入冻结识别器。 | Method | 架构与流式 | — | 暂无 |
+| [2026-12-16](../issues/2026-12-16.md) | [StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production](https://arxiv.org/abs/2612.17710)<br><sub>University of Texas at Austin/Netflix</sub> | 为每条影视音效分轨加入三态帧级时间线。 | Method | — | — | [仅主页](https://jiufengsc.github.io/StemCue/) |
+| [2026-12-16](../issues/2026-12-16.md) | [LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing](https://arxiv.org/abs/2612.20609)<br><sub>AAAI 2027</sub> | 可变基数列表式语音奖励，测试时置换平均去掉位置偏置。 | Method | 数据与评测 | — | 暂无 |
+| [2026-12-16](../issues/2026-12-16.md) | [Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue](https://arxiv.org/abs/2612.21454)<br><sub>AAAI 2027</sub> | 多智能体闭环生成可实现情感控制，并训练先规划再发声的对话模型。 | Method | 数据与评测 | — | 暂无 |
 | [2026-12-12](../issues/2026-12-12.md) | [MOSmaxxing: On the Pitfalls of Optimizing Predicted Speech Quality Scores](https://arxiv.org/abs/2612.16096)<br><sub>MERL</sub> | 对抗扰动与TSE微调表明，抬高预测MOS并不稳定提升听感 | Method | 数据与评测 | — | 暂无 |
 | [2026-12-12](../issues/2026-12-12.md) | [Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets](https://arxiv.org/abs/2612.14317)<br><sub>Adventists AI / Zhejiang University / University of Virginia</sub> | 固定预算下测量十种语音生成目标谁更容易被写中 | Method / Model/Weights | 数据与评测 / 架构与流式 | 全双工与实时交互 | 暂无 |
 | [2026-12-12](../issues/2026-12-12.md) | [Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models](https://arxiv.org/abs/2612.13983)<br><sub>Jinan University</sub> | 用双头流形蒸馏截断冻结语音模型的串行RVQ | Method / System/Code | 架构与流式 | — | [代码已开源](https://github.com/tangdoou/DCMD-Bridge) |
@@ -114,10 +124,11 @@
 | [2026-11-11](../issues/2026-11-11.md) | [Music Inpainting With Similarity-Guided Latent Diffusion](https://arxiv.org/abs/2611.11522)<br><sub>ISMIR 2026</sub> | 相似度检索引导扩散，修补音乐大段缺失。 | — | — | — | 暂无 |
 | [2026-11-11](../issues/2026-11-11.md) | [REAL: Reward Modeling through Evidence-Linked Analysis of Lifelikeness in Generated Speech](https://arxiv.org/abs/2611.12406) | 用时间戳证据链监督训练语音拟真奖励模型。 | — | — | — | 暂无 |
 
-## 副板块收录（4）
+## 副板块收录（5）
 
 主板块在别处、兼属本板块的论文。
 
+- 2026-12-16 · B · [Fish Audio Realtime1-Mini Technical Report](https://arxiv.org/abs/2612.21664)（主板块：全双工与实时交互）
 - 2026-12-12 · B · [X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](https://arxiv.org/abs/2612.14829)（主板块：全双工与实时交互）
 - 2026-12-09 · B · [SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs](https://arxiv.org/abs/2612.10637)（主板块：空间音视频）
 - 2026-12-09 · B · [SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance](https://arxiv.org/abs/2612.11378)（主板块：空间音视频）
