@@ -4,7 +4,7 @@
 
 > 统一全模态基座架构、跨模态理解/生成能力及通用多模态 Agent/工具规划；以实时/全双工交互机制为首要卖点的工作不在本板块（主板块归第 3 板块，本板块可作副板块）；只收好与非常好
 
-共 3 篇 A、26 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 3 篇 A、28 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（3）
 
@@ -21,10 +21,12 @@
   - Tech Report / Method · 代码已开源 · inclusionAI
   - 技术关键词：RWM · full-duplex · dual rollout distillation
 
-## B 类（26）
+## B 类（28）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-16](../issues/2026-12-16.md) | [Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding](https://arxiv.org/abs/2612.19628)<br><sub>AAAI 2027</sub> | 编码前按锚点分段压缩全模态视听令牌 | Method | 架构与流式 | — | 未检测 |
+| [2026-12-16](../issues/2026-12-16.md) | [OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants](https://arxiv.org/abs/2612.17453)<br><sub>Tsinghua University / Alibaba Group / Peking University · ICLR 2027 (withdrawn)</sub> | 免训练构建可修订、可回放原片的全模态视听记忆 | Method | — | — | 未检测 |
 | [2026-12-12](../issues/2026-12-12.md) | [WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://arxiv.org/abs/2612.15097)<br><sub>WeChat Vision/Tencent Inc.</sub> | 三阶段把全模态对齐、多教师蒸馏和闭集判别收进同一双编码器。 | Model/Weights / Tech Report | — | — | [代码已开源](https://github.com/Tencent/WeMM-Embedding) |
 | [2026-12-12](../issues/2026-12-12.md) | [OmniSyntax: Code as a Unified Multimodal Representation for Agents](https://arxiv.org/abs/2612.15424)<br><sub>University of California, Los Angeles/Tsinghua University</sub> | 将各模态重建为可执行程序，供文本模型跨模态阅读与控制 | Method / Benchmark | 推理范式 | — | [仅主页](https://banyuanhao.github.io/OmniSyntax-Page/) |
 | [2026-12-09](../issues/2026-12-09.md) | [ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration](https://arxiv.org/abs/2612.10424)<br><sub>Zhejiang University / Westlake University / Alibaba Group</sub> | 主动调节采样与分辨率，并并行委派子智能体做长视频问答 | 智能体/工具调用 / Method | 在线强化学习 | — | [仅主页](https://github.com/KD-TAO/ParaOmniAgent) |

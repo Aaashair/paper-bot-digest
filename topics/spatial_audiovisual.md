@@ -4,10 +4,14 @@
 
 > 重点聚焦空间理解，Audio-only 与 Audio-Visual 双线并重；与板块 2–5 同一标准（只收好与非常好），无保护名额
 
-共 2 篇 A、19 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 3 篇 A、21 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
-## A 类（2）
+## A 类（3）
 
+- **2026-12-16** · [Distance-Selective Auditory Augmentation on Wireless Hearables](https://arxiv.org/abs/2612.22680) · [第 14 期卡片](../issues/2026-12-16.md#a-2612.22680)
+  - 用对侧陈旧音频在无线助听器上做实时距离选择性增强
+  - System/Code / Method · 暂无
+  - 技术关键词：distance-based auditory augmentation · microphone array · spatial cues
 - **2026-11-13** · [MESH: Multi-receiver Evaluation of Spatial Hearing across Egocentric and Allocentric Views](https://arxiv.org/abs/2611.16787) · [第 2 期卡片](../issues/2026-11-13.md#a-2611.16787)
   - 开源近4万题MESH，评测多接收器自他心空间听觉，现有模型远未过关。
   - Benchmark / Dataset · 代码已开源
@@ -17,10 +21,12 @@
   - Method / Benchmark · 代码已开源 · Donders Institute, Radboud University
   - 技术关键词：masked autoencoder · SELD · Ambisonics
 
-## B 类（19）
+## B 类（21）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-16](../issues/2026-12-16.md) | [Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays](https://arxiv.org/abs/2612.20261)<br><sub>Shandong University of Science and Technology / Henan University of Technology / Texas Tech University</sub> | 无参数导向核嵌入神经算子，一个模型跨阵列做多源测向。 | Method | 架构与流式 | — | [代码已开源](https://github.com/ShuoZHANG-BOT/GKNO) |
+| [2026-12-16](../issues/2026-12-16.md) | [SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes](https://arxiv.org/abs/2612.22501) | 用竞争时隙对齐双耳声源，并联合隐特征与显式预测做空间问答 | Dataset / Method | 架构与流式 / 数据与评测 | — | 暂无 |
 | [2026-12-12](../issues/2026-12-12.md) | [Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes](https://arxiv.org/abs/2612.14905)<br><sub>University of Surrey; Guangxi University</sub> | 为音频语言模型增加可按事件切换的双耳空间证据 | Benchmark / Method | 数据与评测 | — | 暂无 |
 | [2026-12-12](../issues/2026-12-12.md) | [SoundingBoxes: What, When, and Where Sounds Occur in Videos](https://arxiv.org/abs/2612.17343)<br><sub>Adobe Research/Georgia Institute of Technology</sub> | 用四级级联标注蒸馏出联合预测声事件内容、时间与画面位置的模型 | Method / Benchmark | 数据与评测 | — | [仅主页](https://soundingboxes.github.io/) |
 | [2026-12-12](../issues/2026-12-12.md) | [Learning Acoustic Scene Decomposition](https://arxiv.org/abs/2612.17263)<br><sub>University of Pennsylvania · ICLR 2027 (desk rejected)</sub> | 用重渲染误差梯度引导采样，联合恢复多源干声与RIR | Method | — | — | 暂无 |
