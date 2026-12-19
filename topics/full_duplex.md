@@ -4,7 +4,7 @@
 
 > 所有以「实时双向/全双工交互机制或流式主动交互体验」为核心卖点的工作：纯语音全双工、多/全模态全双工交互、主动式流式音视频助手、端到端实时音视频交互系统及其评测
 
-共 4 篇 A、32 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 4 篇 A、35 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（4）
 
@@ -25,10 +25,13 @@
   - Method / Model/Weights · 代码已开源 · NetEase Youdao
   - 技术关键词：Longest Stable Prefix · LSP · stable-prefix
 
-## B 类（32）
+## B 类（35）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-19](../issues/2026-12-19.md) | [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](https://arxiv.org/abs/2612.29415)<br><sub>KAIST AI/Kakao · ICLR 2027</sub> | 固定预算下用L0门控和JET学习全双工KV淘汰 | Method | 架构与流式 | — | [代码已开源](https://github.com/jungwon-choi/DuplexKV) |
+| [2026-12-19](../issues/2026-12-19.md) | [Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech](https://arxiv.org/abs/2612.28911) | 用epoch门闩分开投机起草与外部写入，长任务交ACP。 | Tech Report / System/Code | 架构与流式 | Omni 全模态模型与智能体 | [代码已开源](https://github.com/kkcc-1/Alicization) |
+| [2026-12-19](../issues/2026-12-19.md) | [Pine Voice 1.0: Real-Time Reasoning for Complex Tasks](https://arxiv.org/abs/2612.28768)<br><sub>Pine AI</sub> | 自适应交错推理、口语回复、工具调用与语音控制 | Tech Report / 智能体/工具调用 | 架构与流式 | 音频理解与生成 | 暂无 |
 | [2026-12-16](../issues/2026-12-16.md) | [Fish Audio Automatic Turn Detection Technical Report](https://arxiv.org/abs/2612.21921)<br><sub>Fish Audio</sub> | 单次前向输出八类话轮标记并支持可撤销投机回复 | Tech Report / Model/Weights | 架构与流式 | — | [权重已开源](https://huggingface.co/fishaudio/realtime1-mini-atd) |
 | [2026-12-16](../issues/2026-12-16.md) | [Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue](https://arxiv.org/abs/2612.23558)<br><sub>Korea University / Murf AI · ICLR 2027 Submission</sub> | 用桥接注意力把持久语义记忆接到全双工逐帧生成 | Method | 架构与流式 | — | [仅主页](https://anonymous77077.github.io/Bridge-Duplex_Demo/) |
 | [2026-12-16](../issues/2026-12-16.md) | [Fish Audio Realtime1-Mini Technical Report](https://arxiv.org/abs/2612.21664)<br><sub>Fish Audio Team</sub> | 因果流式编码器对齐35B思考模型，并在打断通话上做结果奖励强化学习 | Tech Report / Model/Weights | 在线强化学习 / 架构与流式 | 音频理解与生成 | [仅主页](https://github.com/fishaudio/fish-realtime) |

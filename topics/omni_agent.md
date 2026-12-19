@@ -54,10 +54,11 @@
 | [2026-11-11](../issues/2026-11-11.md) | [When Audio and Video Mislead: Evaluating Multimodal AI for Conversational Emotion Recognition](https://arxiv.org/abs/2611.11987)<br><sub>Dongguk University · AICompS 2026</sub> | 审计 Omni 模型：匹配的音视频有用，错配会误导。 | — | — | — | 暂无 |
 | [2026-11-11](../issues/2026-11-11.md) | [From Weapons to Events: Evaluating Evidential Support in Multimodal AI for Policing](https://arxiv.org/abs/2611.10245)<br><sub>University of Surrey (CVSSP)</sub> | 执法BWV上评测omni模型事件证据能否被记录支撑。 | — | — | — | 暂无 |
 
-## 副板块收录（1）
+## 副板块收录（2）
 
 主板块在别处、兼属本板块的论文。
 
+- 2026-12-19 · B · [Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech](https://arxiv.org/abs/2612.28911)（主板块：全双工与实时交互）
 - 2026-12-12 · B · [DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks](https://arxiv.org/abs/2612.14354)（主板块：全双工与实时交互）
 
 ---
