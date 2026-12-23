@@ -4,7 +4,7 @@
 
 > 所有以「实时双向/全双工交互机制或流式主动交互体验」为核心卖点的工作：纯语音全双工、多/全模态全双工交互、主动式流式音视频助手、端到端实时音视频交互系统及其评测
 
-共 4 篇 A、35 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 4 篇 A、38 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（4）
 
@@ -25,10 +25,13 @@
   - Method / Model/Weights · 代码已开源 · NetEase Youdao
   - 技术关键词：Longest Stable Prefix · LSP · stable-prefix
 
-## B 类（35）
+## B 类（38）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](../issues/2026-12-23.md) | [LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework](https://arxiv.org/abs/2612.32383)<br><sub>Institute of Computing Technology, Chinese Academy of Sciences/University of Chinese Academy of Sciences</sub> | 用1秒委托和两阶段权重合并拆开话轮与工具执行 | System/Code / 智能体/工具调用 | 架构与流式 | 音频理解与生成 | [代码已开源](https://github.com/ictnlp/LiveAct) |
+| [2026-12-23](../issues/2026-12-23.md) | [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)<br><sub>Nanjing University</sub> | 免训练解耦感知与执行，共享上下文先行动后验证 | System/Code / 智能体/工具调用 | 架构与流式 | Omni 全模态模型与智能体 | [代码已开源](https://github.com/MiG-NJU/MiniSkydive) |
+| [2026-12-23](../issues/2026-12-23.md) | [Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion](https://arxiv.org/abs/2612.33213)<br><sub>Zhejiang University/Unitree Robotics/Ant Group</sub> | 行为状态回写词表，并跨事件保留未执行动作帧。 | Method / Benchmark | 架构与流式 | — | [仅主页](https://movens-live.github.io/) |
 | [2026-12-19](../issues/2026-12-19.md) | [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](https://arxiv.org/abs/2612.29415)<br><sub>KAIST AI/Kakao · ICLR 2027</sub> | 固定预算下用L0门控和JET学习全双工KV淘汰 | Method | 架构与流式 | — | [代码已开源](https://github.com/jungwon-choi/DuplexKV) |
 | [2026-12-19](../issues/2026-12-19.md) | [Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech](https://arxiv.org/abs/2612.28911) | 用epoch门闩分开投机起草与外部写入，长任务交ACP。 | Tech Report / System/Code | 架构与流式 | Omni 全模态模型与智能体 | [代码已开源](https://github.com/kkcc-1/Alicization) |
 | [2026-12-19](../issues/2026-12-19.md) | [Pine Voice 1.0: Real-Time Reasoning for Complex Tasks](https://arxiv.org/abs/2612.28768)<br><sub>Pine AI</sub> | 自适应交错推理、口语回复、工具调用与语音控制 | Tech Report / 智能体/工具调用 | 架构与流式 | 音频理解与生成 | 暂无 |

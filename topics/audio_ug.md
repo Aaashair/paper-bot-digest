@@ -4,7 +4,7 @@
 
 > 语音/音频大模型（含纯音频侧推理、工具调用与语音能动性）、TTS/音效/音乐生成、语音-文本对齐与 tokenizer、大规模高质量语音数据集与管线
 
-共 6 篇 A、88 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 6 篇 A、94 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（6）
 
@@ -33,10 +33,16 @@
   - Dataset · 暂无
   - 技术关键词：source separation · stem-conditioned synthesis · MIDI-to-audio
 
-## B 类（88）
+## B 类（94）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](../issues/2026-12-23.md) | [DragAV: Motion-Controllable Joint Audio-Video Generation](https://arxiv.org/abs/2612.34078)<br><sub>Shanghai Jiao Tong University / Shanghai Innovation Institute / Hong Kong Polytechnic University</sub> | 按模态分别注入与自身时间网格对齐的运动条件 | Method / Dataset | 架构与流式 / 数据与评测 | — | [代码已开源](https://github.com/guangzhaoli/DragAV) |
+| [2026-12-23](../issues/2026-12-23.md) | [Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation](https://arxiv.org/abs/2612.30247)<br><sub>Amazon / The University of Texas at Dallas · ICLR 2027</sub> | 单流预测说话人剖面与语义token，端到端翻译多人对话语音。 | Method / Dataset | 架构与流式 / 数据与评测 | — | 暂无 |
+| [2026-12-23](../issues/2026-12-23.md) | [Reinforcement Learning for Music Generation with Pairwise Reward Modeling](https://arxiv.org/abs/2612.32933)<br><sub>NVIDIA/University of Texas at Austin · ICLR 2027 Submission</sub> | 用成对偏好概率替代逐点打分，做文生音乐强化学习。 | Method | 在线强化学习 | — | [仅主页](https://zhishengzheng.com/duetjudge) |
+| [2026-12-23](../issues/2026-12-23.md) | [InterStem: Joint Variable-Stem Modeling for Simultaneous Music Generation and Separation](https://arxiv.org/abs/2612.31840)<br><sub>MERL · TISMIR (under review)</sub> | 共享DiT一次并行去噪可变音轨，用IST与SRoPE对齐跨轨。 | Method | 架构与流式 | — | [仅主页](https://merl.com/research/highlights/interstem) |
+| [2026-12-23](../issues/2026-12-23.md) | [PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning](https://arxiv.org/abs/2612.33294)<br><sub>AAAI 2027</sub> | 五字段规划配合原生声学条件传输，跨阶段保持目标情感。 | Method | 架构与流式 | — | [代码已开源](https://github.com/MM-Speech/PATHOS-TTS) |
+| [2026-12-23](../issues/2026-12-23.md) | [TS-Encoder: Target-Speaker-Aware Speech Encoding for Speech LLMs in Overlapping Speech](https://arxiv.org/abs/2612.33382)<br><sub>Xiamen University / The Chinese University of Hong Kong, Shenzhen / Nanjing University</sub> | 编码期用门控参考聚焦目标说话人，免波形重建 | Method | 架构与流式 | — | 暂无 |
 | [2026-12-19](../issues/2026-12-19.md) | [LIVoice-Simul Technical Report](https://arxiv.org/abs/2612.26159) | 开源0.6B/4B流式同传，用读写提交和GAP衡量播放连续性。 | Tech Report / Model/Weights | 架构与流式 | — | [代码已开源](https://github.com/Tencent/LIVoice-Simul) |
 | [2026-12-19](../issues/2026-12-19.md) | [Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models](https://arxiv.org/abs/2612.25816)<br><sub>The Chinese University of Hong Kong, Shenzhen/Tencent Hunyuan/Amphion Technology Co., Ltd.</sub> | 测试时把全历史教师蒸馏进少量快速权重，控制长语音对话隐含回复。 | Method | 在线蒸馏 / 推理范式 | — | [代码已开源](https://github.com/JensenYX/SOFT) |
 | [2026-12-16](../issues/2026-12-16.md) | [WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models](https://arxiv.org/abs/2612.18324)<br><sub>Zhejiang University / Token Foundry, Alibaba Group</sub> | 用波形把冻结TTS似然变成奖励，再用GRPO蒸馏LALM表现力。 | Method | 在线强化学习 | — | [未检测](https://github.com/MM-Speech/WaveRL) |
@@ -126,10 +132,11 @@
 | [2026-11-11](../issues/2026-11-11.md) | [Music Inpainting With Similarity-Guided Latent Diffusion](https://arxiv.org/abs/2611.11522)<br><sub>ISMIR 2026</sub> | 相似度检索引导扩散，修补音乐大段缺失。 | — | — | — | 暂无 |
 | [2026-11-11](../issues/2026-11-11.md) | [REAL: Reward Modeling through Evidence-Linked Analysis of Lifelikeness in Generated Speech](https://arxiv.org/abs/2611.12406) | 用时间戳证据链监督训练语音拟真奖励模型。 | — | — | — | 暂无 |
 
-## 副板块收录（6）
+## 副板块收录（7）
 
 主板块在别处、兼属本板块的论文。
 
+- 2026-12-23 · B · [LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework](https://arxiv.org/abs/2612.32383)（主板块：全双工与实时交互）
 - 2026-12-19 · B · [Pine Voice 1.0: Real-Time Reasoning for Complex Tasks](https://arxiv.org/abs/2612.28768)（主板块：全双工与实时交互）
 - 2026-12-16 · B · [Fish Audio Realtime1-Mini Technical Report](https://arxiv.org/abs/2612.21664)（主板块：全双工与实时交互）
 - 2026-12-12 · B · [X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](https://arxiv.org/abs/2612.14829)（主板块：全双工与实时交互）
