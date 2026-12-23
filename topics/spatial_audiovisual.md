@@ -4,7 +4,7 @@
 
 > 重点聚焦空间理解，Audio-only 与 Audio-Visual 双线并重；与板块 2–5 同一标准（只收好与非常好），无保护名额
 
-共 3 篇 A、21 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 3 篇 A、23 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（3）
 
@@ -21,10 +21,12 @@
   - Method / Benchmark · 代码已开源 · Donders Institute, Radboud University
   - 技术关键词：masked autoencoder · SELD · Ambisonics
 
-## B 类（21）
+## B 类（23）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](../issues/2026-12-23.md) | [OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild](https://arxiv.org/abs/2612.35372)<br><sub>Visual Geometry Group, University of Oxford / School of Artificial Intelligence (SAI), Shanghai Jiao Tong University</sub> | 全帧同步预训练加查询解码，联合预测说话人位置与说话状态 | Method / Benchmark | 数据与评测 | — | [仅主页](https://www.robots.ox.ac.uk/~vgg/research/OmniSpeak/) |
+| [2026-12-23](../issues/2026-12-23.md) | [D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes](https://arxiv.org/abs/2612.30171)<br><sub>EmPACT Lab / Nanyang Technological University · ICLR 2027</sub> | 解耦目标声到达与导航方向，并用深度和历史改写偏好。 | Method | 在线强化学习 | — | 暂无 |
 | [2026-12-16](../issues/2026-12-16.md) | [Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays](https://arxiv.org/abs/2612.20261)<br><sub>Shandong University of Science and Technology / Henan University of Technology / Texas Tech University</sub> | 无参数导向核嵌入神经算子，一个模型跨阵列做多源测向。 | Method | 架构与流式 | — | [代码已开源](https://github.com/ShuoZHANG-BOT/GKNO) |
 | [2026-12-16](../issues/2026-12-16.md) | [SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes](https://arxiv.org/abs/2612.22501) | 用竞争时隙对齐双耳声源，并联合隐特征与显式预测做空间问答 | Dataset / Method | 架构与流式 / 数据与评测 | — | 暂无 |
 | [2026-12-12](../issues/2026-12-12.md) | [Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes](https://arxiv.org/abs/2612.14905)<br><sub>University of Surrey; Guangxi University</sub> | 为音频语言模型增加可按事件切换的双耳空间证据 | Benchmark / Method | 数据与评测 | — | 暂无 |
