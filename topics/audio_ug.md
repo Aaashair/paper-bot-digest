@@ -4,7 +4,7 @@
 
 > 语音/音频大模型（含纯音频侧推理、工具调用与语音能动性）、TTS/音效/音乐生成、语音-文本对齐与 tokenizer、大规模高质量语音数据集与管线
 
-共 6 篇 A、94 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 6 篇 A、100 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（6）
 
@@ -33,10 +33,16 @@
   - Dataset · 暂无
   - 技术关键词：source separation · stem-conditioned synthesis · MIDI-to-audio
 
-## B 类（94）
+## B 类（100）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-26](../issues/2026-12-26.md) | [SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It](https://arxiv.org/abs/2612.39974)<br><sub>The University of Texas at Austin / FAIR, Meta Superintelligence Labs</sub> | 把语谱写成可重构的音素物理量文本，冻结文本模型直接处理语音。 | Method | — | — | [仅主页](https://atosystem.github.io/SpeechReader-Demo) |
+| [2026-12-26](../issues/2026-12-26.md) | [ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation](https://arxiv.org/abs/2612.40640)<br><sub>ACE Music Team</sub> | 中间八层循环写计划与音乐令牌，整曲渲染器免重训分窗出声。 | Model/Weights / System/Code | 架构与流式 | — | [仅主页](https://acemusic.ai/acemusic-v1-flash/) |
+| [2026-12-26](../issues/2026-12-26.md) | [ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation](https://arxiv.org/abs/2612.38581)<br><sub>Tsinghua University / Alibaba Group</sub> | 双向合成偏好训练表现力评判并作TTS奖励 | Method / Model/Weights | 在线强化学习 | — | [代码已开源](https://github.com/QwenAudio/FunResearch/tree/main/ExpCritic) |
+| [2026-12-26](../issues/2026-12-26.md) | [ShiKuang: Autoregressive in Time, Parallel in Polyphony](https://arxiv.org/abs/2612.39052)<br><sub>University of Chinese Academy of Sciences</sub> | 按 onset 自回归规划，和弦内音符用掩码扩散并行生成。 | Method | 架构与流式 | — | [代码已开源](https://github.com/LIZESHENG13/ShiKuang) |
+| [2026-12-26](../issues/2026-12-26.md) | [VOX: Language Models Speak in Waveforms](https://arxiv.org/abs/2612.38633)<br><sub>Independent Researcher/Microsoft</sub> | 预训练LLM以1024点块直接生成24kHz波形 | Method / Model/Weights | 架构与流式 | — | 暂无 |
+| [2026-12-26](../issues/2026-12-26.md) | [End-to-end Streaming Speaker-Attributed ASR for Continuous Audio](https://arxiv.org/abs/2612.38703)<br><sub>Amazon AGI</sub> | 固定音频块流式归因，在线注册维持长录音说话人一致。 | Method / System/Code | 架构与流式 / 离线对齐 | — | 暂无 |
 | [2026-12-23](../issues/2026-12-23.md) | [DragAV: Motion-Controllable Joint Audio-Video Generation](https://arxiv.org/abs/2612.34078)<br><sub>Shanghai Jiao Tong University / Shanghai Innovation Institute / Hong Kong Polytechnic University</sub> | 按模态分别注入与自身时间网格对齐的运动条件 | Method / Dataset | 架构与流式 / 数据与评测 | — | [代码已开源](https://github.com/guangzhaoli/DragAV) |
 | [2026-12-23](../issues/2026-12-23.md) | [Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation](https://arxiv.org/abs/2612.30247)<br><sub>Amazon / The University of Texas at Dallas · ICLR 2027</sub> | 单流预测说话人剖面与语义token，端到端翻译多人对话语音。 | Method / Dataset | 架构与流式 / 数据与评测 | — | 暂无 |
 | [2026-12-23](../issues/2026-12-23.md) | [Reinforcement Learning for Music Generation with Pairwise Reward Modeling](https://arxiv.org/abs/2612.32933)<br><sub>NVIDIA/University of Texas at Austin · ICLR 2027 Submission</sub> | 用成对偏好概率替代逐点打分，做文生音乐强化学习。 | Method | 在线强化学习 | — | [仅主页](https://zhishengzheng.com/duetjudge) |

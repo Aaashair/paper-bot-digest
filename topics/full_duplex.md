@@ -4,7 +4,7 @@
 
 > 所有以「实时双向/全双工交互机制或流式主动交互体验」为核心卖点的工作：纯语音全双工、多/全模态全双工交互、主动式流式音视频助手、端到端实时音视频交互系统及其评测
 
-共 4 篇 A、38 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 4 篇 A、41 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（4）
 
@@ -25,10 +25,13 @@
   - Method / Model/Weights · 代码已开源 · NetEase Youdao
   - 技术关键词：Longest Stable Prefix · LSP · stable-prefix
 
-## B 类（38）
+## B 类（41）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-26](../issues/2026-12-26.md) | [Imagining: Text-Only Training for Streaming Omni-Modal Interaction](https://arxiv.org/abs/2612.38500)<br><sub>The Chinese University of Hong Kong / Alibaba Token Hub</sub> | 纯文本逐秒描述微调语言模块，学会流式沉默与回复 | Method / System/Code | 架构与流式 / 数据与评测 | Omni 全模态模型与智能体 | [代码已开源](https://github.com/HarlandZZC/Imagining) |
+| [2026-12-26](../issues/2026-12-26.md) | [Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction](https://arxiv.org/abs/2612.40543) | 共享参数双分支，把轮次骨干改成全双工流式交互 | Method / Model/Weights | 架构与流式 / 数据与评测 | Omni 全模态模型与智能体 | [仅主页](https://tango.today.ai/) |
+| [2026-12-26](../issues/2026-12-26.md) | [DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy](https://arxiv.org/abs/2612.40869) | 三阶段后训练把听说、工具和桌面控制收成一条1Hz策略 | Model/Weights / 智能体/工具调用 | 在线强化学习 / 架构与流式 | Omni 全模态模型与智能体 | [仅主页](https://duplexone.github.io) |
 | [2026-12-23](../issues/2026-12-23.md) | [LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework](https://arxiv.org/abs/2612.32383)<br><sub>Institute of Computing Technology, Chinese Academy of Sciences/University of Chinese Academy of Sciences</sub> | 用1秒委托和两阶段权重合并拆开话轮与工具执行 | System/Code / 智能体/工具调用 | 架构与流式 | 音频理解与生成 | [代码已开源](https://github.com/ictnlp/LiveAct) |
 | [2026-12-23](../issues/2026-12-23.md) | [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)<br><sub>Nanjing University</sub> | 免训练解耦感知与执行，共享上下文先行动后验证 | System/Code / 智能体/工具调用 | 架构与流式 | Omni 全模态模型与智能体 | [代码已开源](https://github.com/MiG-NJU/MiniSkydive) |
 | [2026-12-23](../issues/2026-12-23.md) | [Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion](https://arxiv.org/abs/2612.33213)<br><sub>Zhejiang University/Unitree Robotics/Ant Group</sub> | 行为状态回写词表，并跨事件保留未执行动作帧。 | Method / Benchmark | 架构与流式 | — | [仅主页](https://movens-live.github.io/) |
