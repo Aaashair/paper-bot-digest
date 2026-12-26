@@ -4,7 +4,7 @@
 
 > 严格只收理解：第一人称（可穿戴/AI 眼镜）与 360° 全景视频的时空理解、问答、流式记忆、场景与三维几何感知
 
-共 6 篇 A、75 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
+共 6 篇 A、77 篇 B；由 `export_markdown.py` 每次运行从 `runs/issues.json` 重建，请勿手改。
 
 ## A 类（6）
 
@@ -33,10 +33,12 @@
   - Dataset · 仅主页
   - 技术关键词：motion capture · egocentric · loco-manipulation
 
-## B 类（75）
+## B 类（77）
 
 | 日期 | 标题 | 核心改动 | 类型 | 方法族 | 副板块 | 代码/数据 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2026-12-26](../issues/2026-12-26.md) | [GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction](https://arxiv.org/abs/2612.38240)<br><sub>Yonsei University</sub> | 从RGB预测相机局部射线，并行注入冻结主干做宽视场重建 | Method | 架构与流式 | — | 暂无 |
+| [2026-12-26](../issues/2026-12-26.md) | [PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction](https://arxiv.org/abs/2612.40650)<br><sub>The Hong Kong University of Science and Technology (Guangzhou) / The University of Hong Kong / Chengdu University of Inf</sub> | 低分辨率ERP估位姿，高分辨率立方体几何，寄存器token通信 | Method | 架构与流式 | — | 暂无 |
 | [2026-12-23](../issues/2026-12-23.md) | [EgoChem: Egocentric Video Dataset and Benchmark for Real-World Chemical Experiment Understanding](https://arxiv.org/abs/2612.32243)<br><sub>Shanghai Artificial Intelligence Laboratory/Fudan University/Shanghai Jiao Tong University</sub> | 构建无脚本化学实验第一人称数据集、证据锚定标注与开放问答基准 | Dataset / Benchmark | 数据与评测 | — | [代码已开源](https://ankitala.github.io/EgoChem) |
 | [2026-12-23](../issues/2026-12-23.md) | [TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation](https://arxiv.org/abs/2612.30232)<br><sub>Singapore University of Technology and Design</sub> | 用跨视图梯度共识做全景深度测试时训练 | Method | — | — | 暂无 |
 | [2026-12-19](../issues/2026-12-19.md) | [TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition](https://arxiv.org/abs/2612.27717)<br><sub>Auburn University</sub> | 用同视频时刻对比做无标签两阶段强化学习，单次生成对准动作。 | Method | 在线强化学习 | — | 暂无 |
